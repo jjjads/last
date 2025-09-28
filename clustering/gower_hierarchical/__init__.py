@@ -246,3 +246,4 @@ class GowerHierarchicalClustering:
 
 # 导出主要类
 __all__ = ['GowerHierarchicalClustering']
+
